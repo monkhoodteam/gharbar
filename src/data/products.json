@@ -1,0 +1,90 @@
+{
+  "furniture": [
+    {
+      "id": "f1",
+      "name": "Single Bed with Mattress",
+      "description": "Metal frame, foam mattress. For one person.",
+      "price": 499,
+      "category": "furniture"
+    },
+    {
+      "id": "f2",
+      "name": "Study Table",
+      "description": "Wooden table, basic design. Study or work.",
+      "price": 299,
+      "category": "furniture"
+    },
+    {
+      "id": "f3",
+      "name": "Plastic Chair (Set of 2)",
+      "description": "Stackable plastic chairs. Easy to store.",
+      "price": 149,
+      "category": "furniture"
+    },
+    {
+      "id": "f4",
+      "name": "Wardrobe",
+      "description": "Steel rod, shelves. Hanging and folding.",
+      "price": 399,
+      "category": "furniture"
+    },
+    {
+      "id": "f5",
+      "name": "Bookshelf",
+      "description": "4-tier metal rack. Books and storage.",
+      "price": 249,
+      "category": "furniture"
+    },
+    {
+      "id": "f6",
+      "name": "Bunk Bed",
+      "description": "Double decker for shared rooms.",
+      "price": 799,
+      "category": "furniture"
+    }
+  ],
+  "appliances": [
+    {
+      "id": "a1",
+      "name": "Single Door Fridge",
+      "description": "165L capacity. Basics covered.",
+      "price": 599,
+      "category": "appliances"
+    },
+    {
+      "id": "a2",
+      "name": "Washing Machine",
+      "description": "Semi-automatic, 6kg load.",
+      "price": 449,
+      "category": "appliances"
+    },
+    {
+      "id": "a3",
+      "name": "Air Cooler",
+      "description": "Portable, low power. Small rooms.",
+      "price": 349,
+      "category": "appliances"
+    },
+    {
+      "id": "a4",
+      "name": "Induction Cooktop",
+      "description": "Single burner. Basic cooking.",
+      "price": 199,
+      "category": "appliances"
+    },
+    {
+      "id": "a5",
+      "name": "Ceiling Fan",
+      "description": "Basic 48-inch fan. Room circulation.",
+      "price": 199,
+      "category": "appliances"
+    },
+    {
+      "id": "a6",
+      "name": "LED Desk Lamp",
+      "description": "Adjustable brightness. Late-night study.",
+      "price": 99,
+      "category": "appliances"
+    }
+  ]
+}
